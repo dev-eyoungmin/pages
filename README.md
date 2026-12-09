@@ -12,3 +12,4 @@ Static pages hosted via GitHub Pages.
 - [밀밭 지뢰찾기 (Harvest Sweeper)](./wheat-sweeper/) — 개인정보처리방침, 지원
 - [루미도쿠 (Lumidoku)](./lumidoku/) — 개인정보처리방침, 지원
 - [슬라임 스낵 (Slime Snack)](./slime-snack/) — 개인정보처리방침, 지원
+- [블록위트 (Blockwit)](./blockwit/) — 개인정보처리방침, 지원

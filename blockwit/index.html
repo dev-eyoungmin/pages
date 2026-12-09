@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>블록위트 (Blockwit)</title>
+<meta name="description" content="스테이지마다 새 모형을 만드는 3D 블록 퍼즐 블록위트 · Blockwit, a 3D block puzzle where every stage is a new model to build">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./icon.png">
+<style>
+  main { max-width: 640px; padding-top: 96px; text-align: center; }
+  .logo { width: 96px; height: 96px; margin: 0 auto 24px; border-radius: 22px; display: block; box-shadow: 0 8px 24px rgba(43, 38, 32, 0.18); }
+  h1 { font-size: 36px; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); font-size: 17px; margin: 0 0 16px; }
+  .taglines { list-style: none; padding: 0; margin: 0 auto 48px; max-width: 520px; color: var(--muted); font-size: 14px; line-height: 1.9; }
+  .links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 480px; margin: 0 auto; }
+  @media (max-width: 480px) { .links { grid-template-columns: 1fr; } }
+  .link-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+    color: var(--ink); display: block; text-decoration: none; transition: border-color .15s ease, transform .15s ease;
+  }
+  .link-card:hover { border-color: var(--gold); transform: translateY(-2px); color: var(--ink); }
+  .link-title { font-weight: 600; font-size: 16px; margin-bottom: 4px; }
+  .link-desc { color: var(--muted); font-size: 13px; }
+  .contact { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="./icon.png" alt="Blockwit" width="96" height="96">
+  <h1>블록위트</h1>
+  <p class="tagline">목표를 보고 조각을 놓아 모형을 완성하는 스테이지 500개 3D 블록 퍼즐<br>Blockwit — look at the goal, place the pieces, build the model. 500 stages.</p>
+  <ul class="taglines">
+    <li lang="ja">Blockwit — お手本を見てピースを置き、モデルを完成させよう</li>
+    <li lang="zh-Hans">Blockwit — 看目标、放积木、拼出模型</li>
+    <li lang="zh-Hant">Blockwit — 看目標、放積木、拼出模型</li>
+    <li lang="es">Blockwit — mira el objetivo, coloca las piezas y arma el modelo</li>
+    <li lang="de">Blockwit — Ziel ansehen, Teile setzen, Modell bauen</li>
+    <li lang="fr">Blockwit — regarde le modèle, place les pièces, construis-le</li>
+  </ul>
+
+  <nav class="links">
+    <a class="link-card" href="./privacy.html">
+      <div class="link-title">개인정보처리방침</div>
+      <div class="link-desc">Privacy Policy · プライバシーポリシー · 隐私政策 · 隱私權政策 · Privacidad · Datenschutz · Confidentialité</div>
+    </a>
+    <a class="link-card" href="./support.html">
+      <div class="link-title">지원</div>
+      <div class="link-desc">Support · FAQ · サポート · 支持 · 支援 · Soporte · Hilfe · Assistance</div>
+    </a>
+  </nav>
+
+  <div class="contact">
+    문의 · Contact: <a href="mailto:be.onn.corp@gmail.com">be.onn.corp@gmail.com</a>
+  </div>
+</main>
+</body>
+</html>

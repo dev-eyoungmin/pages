@@ -1,0 +1,44 @@
+:root {
+  --bg: #F7F1E6;
+  --card: #FFFBF3;
+  --ink: #2B2620;
+  --text: #3D362D;
+  --muted: #857B6D;
+  --accent: #2B5FA8;
+  --gold: #F3A712;
+  --border: #E6DCCB;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+:lang(ja) { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; word-break: normal; line-break: strict; }
+:lang(zh-Hans) { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; word-break: normal; }
+:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; word-break: normal; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 96px; }
+header { text-align: center; margin-bottom: 24px; }
+h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.01em; }
+.meta { color: var(--muted); font-size: 14px; }
+.lang { text-align: center; font-size: 14px; margin-bottom: 24px; line-height: 2; }
+.lang a { display: inline-block; padding: 0 6px; }
+section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+h2 { font-size: 18px; margin: 0 0 12px; }
+h3.part { font-size: 22px; margin: 56px 0 8px; text-align: center; scroll-margin-top: 16px; }
+.part-meta { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+p { margin: 0; color: var(--text); white-space: pre-wrap; }
+a { color: var(--accent); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+a:hover { color: var(--gold); }
+.top { text-align: right; font-size: 13px; margin: -4px 0 0; }
+footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
